@@ -1,0 +1,10 @@
+# Python 3.10+. Every reported number reproduces exactly with scikit-learn 1.6 to 1.8.
+# scikit-learn 1.9+ changes results for class-weighted Random Forests, hence the upper bound.
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.6,<1.9
+xgboost>=2.0
+openpyxl>=3.1
+matplotlib>=3.7
+seaborn>=0.13
+jupyter
